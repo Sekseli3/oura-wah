@@ -1,0 +1,16 @@
+[project]
+name = "oura-wah"
+version = "0.1.0"
+description = "A spare Oura ring as a hand-controlled wah, sent out as MIDI CC"
+requires-python = ">=3.11"
+dependencies = [
+    "bleak>=1.0",
+    "pycryptodome>=3.20,<4",
+    "numpy",
+    "matplotlib",
+    "mido>=1.3.3",
+    "python-rtmidi>=1.5.8",
+]
+
+[tool.uv]
+package = false
