@@ -12,32 +12,13 @@ You have to put your own key on the ring to talk to it. After that the Oura app 
 
 ## Pairing
 
-Pairing is done with [open_oura](https://github.com/Th0rgal/open_oura), you only do it once.
+Pair the ring with [open_oura](https://github.com/Th0rgal/open_oura), their README covers it. You need two things from that: the ring's Bluetooth address and its key file.
 
-Factory reset the ring in the Oura app first (it starts blinking blue on the charger), and turn off Bluetooth on your phone so it doesn't grab the ring.
-
-```sh
-git clone https://github.com/Th0rgal/open_oura
-cd open_oura
-cargo build --release
-./target/release/oura --name "" scan
-```
-
-Find your ring in the list and copy its address. Then pair, and save the key into this repo:
-
-```sh
-./target/release/oura --address <address> --key-file /path/to/oura-wah/ring.key pair
-```
-
-And tell the scripts which ring to use (put it in your `.zshrc` or similar):
+Put the key in this folder as `ring.key` (it's gitignored) and the address in an env var:
 
 ```sh
 export OURA_ADDRESS=<address>
 ```
-
-`ring.key` is gitignored, don't commit it.
-
-If pairing fails on macOS with "Peer removed pairing information", remove the ring in System Settings > Bluetooth and scan again. The address might change after that. Your terminal also needs Bluetooth permission.
 
 ## Check it works
 
