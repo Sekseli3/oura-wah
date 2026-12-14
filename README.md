@@ -2,9 +2,7 @@
 
 Hand wah from an Oura ring, Herman Li style. Rock your hand and the wah follows.
 
-[![demo](media/demo.gif)](media/demo.mp4)
-
-Click it for the full video with sound.
+https://github.com/user-attachments/assets/3d33888b-2ece-41b4-bb7b-b9c4f29232b3
 
 It reads the ring's accelerometer over Bluetooth, figures out the tilt and sends it out as MIDI CC, so pretty much any plugin with MIDI learn can use it. I built it for my own amp sims, [Camel Impulse](https://camelimpulse.com).
 
@@ -126,7 +124,6 @@ The ring has a gyro too but you can't stream it, so turning your hand left and r
 - `record.py` record to CSV
 - `compare.py` plot a recording through the filters
 - `live.py` the actual wah
-- `media/` the demo video
 
 </details>
 
